@@ -1,0 +1,50 @@
+ACTIVACIÓN DE AUTENTICACIÓN DE DOS FACTORES
+
+🔐 ¿Qué necesitas?
+
+- Un smartphone.
+- Una app de autenticación (recomendaciones gratuitas: Google Authenticator, Microsoft Authenticator o Authy).
+- Acceso a tu cuenta del servicio donde quieres activar el 2FA.
+
+📱 Paso 1: Instalar una app de autenticación
+
+Ve a la tienda de aplicaciones de tu teléfono (Play Store o App Store) y descarga una de estas opciones:
+
+- Google Authenticator
+- Microsoft Authenticator
+- Authy (permite hacer copias de seguridad)
+
+⚙️ Paso 2: Entrar a la configuración de seguridad del servicio
+
+Dentro de la web o app del servicio (ej. Twitter, Gmail, Facebook, Instagram, etc.):
+
+1. Ve a Ajustes o Configuración.
+2. Busca la sección de Privacidad y seguridad (o directamente Seguridad).
+3. Selecciona Verificación en dos pasos (2FA) o Autenticación de dos factores.
+
+🔗 Paso 3: Vincular la cuenta con tu app
+
+El servicio te mostrará una de estas dos opciones:
+
+- Código QR → Abre tu app de autenticación, pulsa el símbolo + y escanea el código.
+- Clave manual → Copia la clave larga (letras/números) y pégala en la app (opción “ingresar clave manualmente”).
+- Una vez vinculado, tu app empezará a generar un código de 6 dígitos que cambia cada 30 segundos.
+
+✅ Paso 4: Verificar que funciona
+
+El servicio te pedirá que ingreses el código actual que aparece en tu app.
+
+- Escríbelo y haz clic en Verificar o Activar.
+
+🗝️ Paso 5: Guardar los códigos de respaldo (¡IMPORTANTE!)
+
+El servicio te entregará una lista de códigos de recuperación (8 a 10 códigos de una sola vez).
+
+- Guárdalos en un lugar seguro (fuera de tu teléfono): papel impreso, gestor de contraseñas, o caja fuerte digital.
+- Si pierdes tu teléfono, usarás uno de esos códigos para acceder nuevamente.
+
+⚠️ Consejos adicionales
+
+- No desactives el 2FA a menos que sea necesario.
+- Si cambias de teléfono, desactiva el 2FA antes en cada servicio o migra las cuentas desde tu app (Authy lo permite; Authenticator requiere re-escaneo manual).
+- Nunca compartas tu código con nadie (ni siquiera con “soporte técnico”).
